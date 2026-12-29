@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost &amp; Found — calmlemon</title>
+  <meta name="description" content="A piece of your attention was found wandering near the internet. It is waiting at the calmlemon lost-and-found desk to be claimed.">
+  <meta name="theme-color" content="#f4ead8">
+  <meta property="og:title" content="We found something of yours.">
+  <meta property="og:description" content="One piece of attention, slightly distracted, currently unclaimed at the calmlemon lost-and-found desk.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calmlemon787.github.io/lost-attention.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <script>(function(){try{var p=new URLSearchParams(location.search).get('lang');var v=(p||localStorage.getItem('calmlemon_lang')||'en').toLowerCase();var l=v.indexOf('zh')===0?'zh-CN':v.indexOf('ja')===0?'ja':v.indexOf('es')===0?'es':'en';document.documentElement.lang=l;document.documentElement.dataset.lang=l==='zh-CN'?'zh':l;}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="locales.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="hub.js" defer></script>
+  <script src="found.js" defer></script>
+</head>
+<body class="found-page" data-page="found">
+  <a class="skip-link" href="#foundMain" data-i18n="found.skip">Skip to content</a>
+
+  <div class="top-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span data-i18n="found.ticker.case">LOST &amp; FOUND · CASE FILE NO. 0417</span><i>✳</i>
+      <span data-i18n="found.ticker.item">ITEM: ONE PIECE OF ATTENTION · STATUS: UNCLAIMED</span><i>✳</i>
+      <span data-i18n="hub.ticker.noPoint">No accounts · No cookies · No point</span><i>✳</i>
+      <span data-i18n="found.ticker.case">LOST &amp; FOUND · CASE FILE NO. 0417</span><i>✳</i>
+      <span data-i18n="found.ticker.item">ITEM: ONE PIECE OF ATTENTION · STATUS: UNCLAIMED</span><i>✳</i>
+      <span data-i18n="hub.ticker.noPoint">No accounts · No cookies · No point</span><i>✳</i>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-wrap" aria-label="Main navigation" data-i18n-aria-label="found.nav.label">
+      <a class="brand" href="index.html" aria-label="calmlemon home" data-i18n-aria-label="home.brandAria">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-name">calmlemon</span>
+        <span class="brand-en" data-i18n="found.brand.en">LOST &amp; FOUND</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="hub.nav.doors">Today's doors</a>
+        <a href="issue-04.html" data-i18n="hub.nav.magazine">The Magazine</a>
+        <a href="invite.html" data-i18n="hub.nav.ticket">The Ticket</a>
+        <a href="#claim" data-i18n="found.nav.claim">Claim desk</a>
+      </div>
+      <div class="nav-actions">
+        <label class="lang-switch">
+          <span class="lang-glyph" aria-hidden="true">◎</span>
+          <select data-lang-switcher data-i18n-aria-label="lang.label" aria-label="Language">
+            <option value="zh">中文</option>
+            <option value="en">EN</option>
+            <option value="ja">日本語</option>
+            <option value="es">ES</option>
+          </select>
+        </label>
+        <a class="btn btn-small btn-ink" href="#claim" data-i18n="found.nav.claimShort">Claim it <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" data-i18n-aria-label="home.menu.open" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="foundMain">
+    <section class="found-hero" aria-labelledby="foundTitle">
+      <div class="found-hero-copy">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span> <span data-i18n="found.hero.eyebrow">LOST &amp; FOUND DESK · OPEN FOR NO APPARENT REASON</span></p>
+        <h1 class="found-title reveal" id="foundTitle" data-i18n="found.hero.title">We found<br><span class="mark-red">something</span><br>of yours.</h1>
+        <p class="found-lead reveal" data-i18n="found.hero.lead">A piece of your attention was discovered wandering near the internet, completely unattended. It has been logged, labelled, and kept safe at our front desk. We are mildly surprised it made it this far.</p>
+        <div class="found-actions reveal">
+          <a class="btn btn-primary btn-large" href="#claim" data-i18n="found.hero.primary">Claim it at the desk <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost btn-large" href="#foundHow" data-i18n="found.hero.secondary">What is this place? <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="found-fine reveal" data-i18n="found.hero.fine">No ID required. No account. No proof of ownership, obviously.</p>
+      </div>
+
+      <div class="found-art reveal" aria-label="A lost property tag for one piece of attention" data-i18n-aria-label="found.hero.artAria">
+        <div class="found-tag-hole" aria-hidden="true"></div>
+        <div class="found-tag-card">
+          <span class="found-tag-kicker" data-i18n="found.tag.kicker">LOST PROPERTY TAG</span>
+          <h2 data-i18n="found.tag.title">Attention</h2>
+          <dl class="found-tag-list">
+            <div><dt data-i18n="found.tag.itemLabel">Item</dt><dd data-i18n="found.tag.itemValue">One piece of attention</dd></div>
+            <div><dt data-i18n="found.tag.conditionLabel">Condition</dt><dd data-i18n="found.tag.conditionValue">Slightly distracted</dd></div>
+            <div><dt data-i18n="found.tag.foundLabel">Found near</dt><dd data-i18n="found.tag.foundValue">Your inbox</dd></div>
+            <div><dt data-i18n="found.tag.claimLabel">Claim no.</dt><dd>0417</dd></div>
+          </dl>
+          <div class="found-tag-stamp" aria-hidden="true" data-i18n="found.tag.stamp">UNCLAIMED</div>
+        </div>
+        <div class="found-spark" aria-hidden="true">✳</div>
+        <div class="found-note" data-i18n="found.art.note">Not responsible for items left unattended near the internet.</div>
+      </div>
+    </section>
+
+    <section class="section found-claim-section" id="claim" aria-labelledby="claimTitle">
+      <div class="claim-card reveal">
+        <div class="claim-progress" aria-hidden="true"><span id="claimProgress"></span></div>
+
+        <div class="claim-step claim-intro" id="claimIntro">
+          <p class="kicker" data-i18n="found.intro.kicker"><span>01</span> CLAIM DESK / STATE YOUR BUSINESS</p>
+          <h2 id="claimTitle" data-i18n="found.intro.title">Claim your attention.</h2>
+          <p class="claim-lead" data-i18n="found.intro.lead">No documents required. We will ask three very irresponsible questions and then hand it over. Probably.</p>
+          <div class="claim-actions">
+            <button class="btn btn-primary btn-large" id="claimStartButton" type="button" data-i18n="found.intro.start">Start the claim <span aria-hidden="true">↗</span></button>
+            <span class="claim-micro" data-i18n="found.intro.micro">Takes roughly 30 seconds. That's the whole point.</span>
+          </div>
+        </div>
+
+        <div class="claim-step" id="claimStep1" hidden>
+          <p class="claim-step-no" data-i18n="found.step1.no">QUESTION 1 OF 3</p>
+          <h2 data-i18n="found.step1.question">What were you supposed to be doing three minutes ago?</h2>
+          <div class="claim-options" role="group" aria-label="Answer question 1" data-i18n-aria-label="found.step1.aria">
+            <button class="claim-option" type="button" data-claim1="work" data-i18n="found.step1.option1">Working / studying</button>
+            <button class="claim-option" type="button" data-claim1="sleep" data-i18n="found.step1.option2">Sleeping</button>
+            <button class="claim-option" type="button" data-claim1="none" data-i18n="found.step1.option3">I genuinely have no idea</button>
+          </div>
+        </div>
+
+        <div class="claim-step" id="claimStep2" hidden>
+          <p class="claim-step-no" data-i18n="found.step2.no">QUESTION 2 OF 3</p>
+          <h2 data-i18n="found.step2.question">How would you describe your attention?</h2>
+          <div class="claim-options" role="group" aria-label="Answer question 2" data-i18n-aria-label="found.step2.aria">
+            <button class="claim-option" type="button" data-claim2="scattered" data-i18n="found.step2.option1">Slightly scattered</button>
+            <button class="claim-option" type="button" data-claim2="distracted" data-i18n="found.step2.option2">Easily distracted</button>
+            <button class="claim-option" type="button" data-claim2="this" data-i18n="found.step2.option3">Currently reading this</button>
+          </div>
+        </div>
+
+        <div class="claim-step claim-scanning" id="claimStep3" hidden>
+          <p class="claim-step-no" data-i18n="found.step3.no">QUESTION 3 OF 3</p>
+          <h2 data-i18n="found.step3.question">Do you promise to use it irresponsibly?</h2>
+          <div class="claim-options" role="group" aria-label="Answer question 3" data-i18n-aria-label="found.step3.aria">
+            <button class="claim-option" type="button" data-claim3="yes" data-i18n="found.step3.option1">Yes, absolutely</button>
+            <button class="claim-option" type="button" data-claim3="maybe" data-i18n="found.step3.option2">Probably</button>
+            <button class="claim-option" type="button" data-claim3="already" data-i18n="found.step3.option3">I'm already doing it</button>
+          </div>
+          <div class="claim-scan" id="claimScan" hidden aria-live="polite">
+            <div class="claim-scan-log" id="claimScanLog"></div>
+            <div class="claim-progress claim-progress-scan" aria-hidden="true"><span id="claimScanBar"></span></div>
+          </div>
+        </div>
+
+        <div class="claim-step claim-result" id="claimResult" hidden>
+          <p class="claim-result-label" data-i18n="found.result.label">CLAIM APPROVED / LOST PROPERTY LEDGER</p>
+          <h2 data-i18n="found.result.title">It's yours again.</h2>
+          <p class="claim-result-copy" id="claimResultCopy"></p>
+          <div class="claim-certificate">
+            <div class="claim-cert-head"><span data-i18n="found.result.certLeft">CALMLEMON LOST &amp; FOUND</span><span id="claimNumber">NO. 0417</span></div>
+            <div class="claim-cert-body">
+              <span class="claim-cert-item" data-i18n="found.result.certItem">ONE PIECE OF ATTENTION</span>
+              <span class="claim-cert-condition" id="claimCondition"></span>
+              <span class="claim-cert-stamp" aria-hidden="true" data-i18n="found.result.certStamp">RETURNED</span>
+            </div>
+          </div>
+          <p class="claim-treatment-copy" data-i18n="found.result.treatmentText">Your attention has been returned with one small scratch. Recommended treatment: ten seconds of doing absolutely nothing.</p>
+          <div class="claim-actions">
+            <button class="btn btn-primary btn-large" id="claimTreatmentButton" type="button" data-i18n="found.result.treatmentButton">Start the 10-second treatment <span aria-hidden="true">↗</span></button>
+            <button class="btn btn-ghost btn-large" id="claimAgainButton" type="button" data-i18n="found.result.again">File another claim</button>
+          </div>
+        </div>
+
+        <div class="claim-step claim-treatment" id="claimTreatment" hidden aria-live="polite">
+          <p class="claim-result-label" data-i18n="found.treatment.label">TREATMENT IN PROGRESS / PLEASE DO NOTHING</p>
+          <h2 id="treatmentCountdown">10</h2>
+          <p class="claim-treatment-lead" data-i18n="found.treatment.lead">Leave the screen alone and let your attention recalibrate. We will tell you when it is safe to be productive again.</p>
+          <div class="claim-treatment-done" id="claimTreatmentDone" hidden>
+            <h2 data-i18n="found.treatment.doneTitle">Good enough.</h2>
+            <p data-i18n="found.treatment.doneText">Your attention has been returned, slightly scratched but fully operational. Now go back to whatever you were avoiding.</p>
+            <div class="claim-actions">
+              <a class="btn btn-primary btn-large" href="index.html" data-i18n="found.treatment.back">Back to calmlemon <span aria-hidden="true">→</span></a>
+              <button class="btn btn-ghost btn-large" id="claimAgainButton2" type="button" data-i18n="found.result.again">File another claim</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section found-how" id="foundHow" aria-labelledby="foundHowTitle">
+      <div class="found-how-grid">
+        <div class="found-how-copy reveal">
+          <p class="kicker" data-i18n="found.how.kicker"><span>02</span> WHAT IS THIS PLACE?</p>
+          <h2 id="foundHowTitle" data-i18n="found.how.title">A lost-and-found desk for the internet's most easily misplaced thing.</h2>
+          <p data-i18n="found.how.p1">This is the second room of calmlemon. We found a piece of attention lying around and, rather than asking awkward questions, built an entire desk for it.</p>
+          <p data-i18n="found.how.p2">There is no real lost property here, no account to create, and nothing to buy. Only a form that asks questions nobody needed to answer and returns an item you never knew was missing.</p>
+        </div>
+        <div class="found-how-links reveal">
+          <a class="found-link-card" href="issue-04.html">
+            <span class="found-link-no">01</span>
+            <strong data-i18n="hub.footer.magazine">The Magazine</strong>
+            <span data-i18n="found.how.link1">Read something wonderfully unnecessary <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="found-link-card" href="index.html">
+            <span class="found-link-no">02</span>
+            <strong data-i18n="found.how.hub">All three doors</strong>
+            <span data-i18n="found.how.link2">Go back and pick a different branch <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="found-link-card" href="invite.html">
+            <span class="found-link-no">03</span>
+            <strong data-i18n="hub.footer.ticket">The Experience Ticket</strong>
+            <span data-i18n="found.how.link3">Tear open a completely unnecessary ticket <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html" aria-label="Back to top" data-i18n-aria-label="home.footer.topAria">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span class="brand-name">calmlemon</span>
+        </a>
+        <p data-i18n="home.footer.tagline">Do something beautifully unnecessary.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <span class="footer-label" data-i18n="hub.footer.col1">Open a door</span>
+          <a href="issue-04.html" data-i18n="hub.footer.magazine">The Magazine</a>
+          <a href="lost-attention.html" data-i18n="hub.footer.found">Lost &amp; Found</a>
+          <a href="invite.html" data-i18n="hub.footer.ticket">The Experience Ticket</a>
+        </div>
+        <div>
+          <span class="footer-label" data-i18n="found.footer.col2">Lost something?</span>
+          <a href="#claim" data-i18n="found.footer.claim">Return to the claim desk</a>
+          <a href="index.html" data-i18n="found.footer.hub">Back to calmlemon</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="hub.footer.copyright">© 2026 calmlemon · A small club of unnecessary things</span>
+      <span data-i18n="home.footer.made">Made with sunshine, not with your data.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
