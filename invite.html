@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你收到一张 calmlemon 体验券 — calmlemon</title>
+  <meta name="description" content="一封来自 calmlemon 的试读邀请。里面没有优惠券，没有发布会，也没有改变人生的课程，只有一点没用的快乐。">
+  <meta name="theme-color" content="#19251f">
+  <meta property="og:title" content="听说你最近缺一点没用的快乐。">
+  <meta property="og:description" content="calmlemon 第 04 期试读邀请：凭此券可兑换三分钟毫无意义的快乐。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calmlemon787.github.io/invite.html">
+  <meta property="og:image" content="https://calmlemon787.github.io/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>(function(){try{var p=new URLSearchParams(location.search).get('lang');var v=(p||localStorage.getItem('calmlemon_lang')||'en').toLowerCase();var l=v.indexOf('zh')===0?'zh-CN':v.indexOf('ja')===0?'ja':v.indexOf('es')===0?'es':'en';document.documentElement.lang=l;document.documentElement.dataset.lang=l==='zh-CN'?'zh':l;}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="locales.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="invite.js" defer></script>
+</head>
+<body class="invite-page" data-page="invite">
+  <a class="skip-link" href="#inviteMain" data-i18n="invite.skip">跳到邀请函</a>
+
+  <header class="invite-top">
+    <a class="brand brand-light" href="index.html" aria-label="calmlemon 首页" data-i18n-aria-label="home.brandAria">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span class="brand-name">calmlemon</span>
+    </a>
+    <div class="invite-top-right">
+      <span class="invite-issue" data-i18n="invite.issue">第 04 期 · 冬季刊 · 试读邀请</span>
+      <label class="lang-switch lang-switch-light">
+        <span class="lang-glyph" aria-hidden="true">◎</span>
+        <select data-lang-switcher data-i18n-aria-label="lang.label" aria-label="语言">
+          <option value="zh">中文</option>
+          <option value="en">EN</option>
+          <option value="ja">日本語</option>
+          <option value="es">ES</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="invite-main" id="inviteMain">
+    <section class="invite-stage" aria-labelledby="inviteTitle">
+      <div class="invite-stamp" aria-hidden="true" data-i18n="invite.stamp">仅限<br>好奇的人</div>
+      <p class="kicker" data-i18n="invite.kicker"><span>✉</span> A LITTLE INVITATION / 请不要严肃对待</p>
+      <h1 id="inviteTitle" data-i18n="invite.title">
+        听说你最近<br>
+        缺一点<span class="invite-highlight">没用的快乐</span>。
+      </h1>
+      <p class="invite-lead" data-i18n="invite.lead">
+        所以，我们斗胆把这封邀请函塞进了你的收件箱。<br>
+        里面没有优惠券，没有发布会，也没有改变人生的课程。
+      </p>
+
+      <div class="invite-ticket" id="inviteTicket">
+        <div class="invite-ticket-left">
+          <span class="ticket-kicker" data-i18n="invite.ticketKicker">ADMIT ONE CURIOUS PERSON</span>
+          <h2 data-i18n="invite.ticketTitle">calmlemon 体验券</h2>
+          <ul>
+            <li data-i18n="invite.li1">可兑换：3 分钟毫无意义的快乐</li>
+            <li data-i18n="invite.li2">有效期：你开心的时候</li>
+            <li data-i18n="invite.li3">适用人群：手有点欠的人</li>
+            <li data-i18n="invite.li4">使用方式：撕开它，然后随便逛逛</li>
+          </ul>
+        </div>
+        <div class="invite-ticket-right" aria-hidden="true">
+          <div class="seal" data-i18n="invite.seal">闲</div>
+          <span>NO. 0001</span>
+        </div>
+      </div>
+
+      <div class="invite-actions">
+        <button class="btn btn-primary btn-large" id="openInvite" type="button" data-i18n="invite.open">撕开邀请函 <span aria-hidden="true">↗</span></button>
+        <a class="btn btn-ghost btn-large" href="issue-04.html" data-i18n="invite.preview">先看看这里是什么 <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="invite-fine" data-i18n="invite.fine">* 温馨提示：本俱乐部仅提供轻度整蛊、几篇闲文和大量废话，不提供任何真实承诺。</p>
+    </section>
+  </main>
+
+  <footer class="invite-footer" data-i18n="invite.footer">
+    calmlemon · 一本没什么用的电子杂志 · 不收集你的任何信息
+  </footer>
+
+  <div class="invite-reveal" id="inviteReveal" hidden>
+    <div class="invite-reveal-card" role="dialog" aria-modal="true" aria-labelledby="revealTitle">
+      <span class="reveal-mark" aria-hidden="true">✳</span>
+      <p class="kicker" data-i18n="invite.reveal.kicker"><span>叮</span> 你果然没忍住</p>
+      <h2 id="revealTitle" data-i18n="invite.reveal.title">欢迎光临，<br>好奇的人。</h2>
+      <p data-i18n="invite.reveal.text">你刚刚亲手撕开了一张完全不需要撕开的体验券。很好，我们喜欢这种行动力。<br>接下来，请随意浪费一点时间。</p>
+      <div class="invite-reveal-actions">
+        <a class="btn btn-primary btn-large" href="issue-04.html" data-i18n="invite.reveal.enter">进去坐坐 <span aria-hidden="true">→</span></a>
+        <button class="btn btn-ghost btn-large" id="stayHere" type="button" data-i18n="invite.reveal.stay">我再欣赏一下邀请函</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
