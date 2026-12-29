@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calmlemon — 正经地，做一些不正经的小事</title>
+  <meta name="description" content="calmlemon 是一本没什么用、但可能让你开心三分钟的电子杂志。读点闲文，玩点无伤大雅的小整蛊。">
+  <meta name="theme-color" content="#f4ead8">
+  <meta property="og:title" content="calmlemon — 第 04 期：浪费时间特辑">
+  <meta property="og:description" content="正经地，做一些不正经的小事。一本不产出任何价值、但可能让你开心三分钟的电子杂志。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calmlemon787.github.io/">
+  <meta property="og:image" content="https://calmlemon787.github.io/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <script>(function(){try{var p=new URLSearchParams(location.search).get('lang');var v=(p||localStorage.getItem('calmlemon_lang')||'en').toLowerCase();var l=v.indexOf('zh')===0?'zh-CN':v.indexOf('ja')===0?'ja':v.indexOf('es')===0?'es':'en';document.documentElement.lang=l;document.documentElement.dataset.lang=l==='zh-CN'?'zh':l;}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="locales.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="home-page" data-page="home">
+  <a class="skip-link" href="#main" data-i18n="home.skip">跳到正文</a>
+
+  <div class="top-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span data-i18n="home.ticker.issue">calmlemon · 第 04 期 · 冬季刊</span><i>✳</i>
+      <span data-i18n="home.ticker.idle">今日宜：认真发呆</span><i>✳</i>
+      <span data-i18n="home.ticker.magazine">一本没什么用的电子杂志</span><i>✳</i>
+      <span data-i18n="home.ticker.antiBusy">今日忌：假装很忙</span><i>✳</i>
+      <span data-i18n="home.ticker.issue">calmlemon · 第 04 期 · 冬季刊</span><i>✳</i>
+      <span data-i18n="home.ticker.idle">今日宜：认真发呆</span><i>✳</i>
+      <span data-i18n="home.ticker.magazine">一本没什么用的电子杂志</span><i>✳</i>
+      <span data-i18n="home.ticker.antiBusy">今日忌：假装很忙</span><i>✳</i>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-wrap" aria-label="主导航" data-i18n-aria-label="home.nav.label">
+      <a class="brand" href="index.html" aria-label="calmlemon 首页" data-i18n-aria-label="home.brandAria">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-name">calmlemon</span>
+        <span class="brand-en" data-i18n="home.brand.en">SMALL MAGAZINE</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#issue" data-i18n="home.nav.issue">本期目录</a>
+        <a href="#lab" data-i18n="home.nav.lab">互动实验室</a>
+        <a href="#manifesto" data-i18n="home.nav.manifesto">俱乐部宣言</a>
+        <a href="#newsletter" data-i18n="home.nav.newsletter">calmlemon 通讯</a>
+      </div>
+      <div class="nav-actions">
+        <label class="lang-switch">
+          <span class="lang-glyph" aria-hidden="true">◎</span>
+          <select data-lang-switcher data-i18n-aria-label="lang.label" aria-label="语言">
+            <option value="zh">中文</option>
+            <option value="en">EN</option>
+            <option value="ja">日本語</option>
+            <option value="es">ES</option>
+          </select>
+        </label>
+        <button class="btn btn-small btn-ink" type="button" data-random-exp data-i18n="home.nav.random">
+          随便逛逛 <span aria-hidden="true">↗</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航菜单" data-i18n-aria-label="home.menu.open" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="home.hero.eyebrow"><span class="eyebrow-dot"></span> 第 04 期 · 冬季刊 · 今日宜发呆</p>
+        <h1 class="hero-title reveal" id="heroTitle" data-i18n="home.hero.title">
+          正经地，<br>
+          做一些<span class="mark-red">不正经</span><br>
+          的小事。
+        </h1>
+        <p class="hero-lead reveal" data-i18n="home.hero.lead">
+          calmlemon 是一本不产出任何价值、但可能让你开心三分钟的电子杂志。<br>
+          这里有不太正经的文章、无伤大雅的小整蛊，以及大量一本正经的胡说八道。
+        </p>
+        <div class="hero-actions reveal">
+          <button class="btn btn-primary btn-large" type="button" data-random-exp data-i18n="home.hero.random">
+            随机领一件闲事 <span aria-hidden="true">↗</span>
+          </button>
+          <a class="btn btn-ghost btn-large" href="#issue" data-i18n="home.hero.browse">先翻翻目录 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof reveal">
+          <div class="avatar-stack" aria-hidden="true" data-i18n="home.hero.avatars">
+            <span>闲</span><span>事</span><span>✳</span>
+          </div>
+          <p data-i18n="home.hero.proof"><strong>0 位</strong>正式会员，<strong>∞ 位</strong>路过的好奇人士。<br>因为这里根本不设会员。</p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="一杯正在晒太阳的咖啡插画" data-i18n-aria-label="home.hero.artAria">
+        <div class="hero-shape hero-shape-red" aria-hidden="true"></div>
+        <div class="hero-shape hero-shape-checker" aria-hidden="true"></div>
+        <figure class="hero-card">
+          <div class="hero-card-head">
+            <span data-i18n="home.hero.cardToday">今日闲事 / NO. 037</span>
+            <span>EST. 2026</span>
+          </div>
+          <svg class="hero-illustration" viewBox="0 0 520 470" role="img" aria-label="一杯咖啡在太阳下休息" data-i18n-aria-label="home.hero.svgAria">
+            <rect width="520" height="470" fill="#f3c849"/>
+            <circle cx="380" cy="150" r="96" fill="#e6482e"/>
+            <g stroke="#19251f" stroke-width="6" stroke-linecap="round">
+              <path d="M347 132 q9 -13 18 0"/>
+              <path d="M395 132 q9 -13 18 0"/>
+              <path d="M367 165 q15 17 30 0"/>
+            </g>
+            <path d="M0 365 Q125 300 250 355 T520 340 V470 H0 Z" fill="#335c8c"/>
+            <path d="M0 398 Q130 350 260 394 T520 380 V470 H0 Z" fill="#19251f"/>
+            <g fill="#f4ead8">
+              <circle cx="76" cy="88" r="9"/><circle cx="116" cy="63" r="5"/>
+              <circle cx="45" cy="145" r="5"/><circle cx="462" cy="60" r="7"/>
+            </g>
+            <g transform="rotate(-4 250 290)">
+              <ellipse cx="250" cy="392" rx="145" ry="30" fill="#f4ead8" stroke="#19251f" stroke-width="7"/>
+              <path d="M173 236 H342 L326 352 Q321 382 290 382 H224 Q193 382 188 352 Z" fill="#f4ead8" stroke="#19251f" stroke-width="7" stroke-linejoin="round"/>
+              <path d="M342 268 h24 q46 0 39 44 q-7 42 -52 42 h-20" fill="none" stroke="#19251f" stroke-width="7" stroke-linecap="round"/>
+              <path d="M179 250 H337 L332 286 H184 Z" fill="#e6482e" stroke="#19251f" stroke-width="7" stroke-linejoin="round"/>
+              <ellipse cx="258" cy="239" rx="84" ry="19" fill="#8a4b2a" stroke="#19251f" stroke-width="7"/>
+              <g fill="none" stroke="#19251f" stroke-width="7" stroke-linecap="round">
+                <path d="M220 204 q-18 -22 0 -42 q15 -18 0 -37"/>
+                <path d="M263 196 q-18 -22 0 -42 q15 -18 0 -37"/>
+                <path d="M305 204 q-18 -22 0 -42 q15 -18 0 -37"/>
+              </g>
+              <g fill="#19251f">
+                <circle cx="234" cy="314" r="6"/><circle cx="282" cy="314" r="6"/>
+              </g>
+              <path d="M243 337 q15 12 30 0" fill="none" stroke="#19251f" stroke-width="6" stroke-linecap="round"/>
+              <path d="M204 326 l-12 8 M312 326 l12 8" stroke="#e6482e" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <g fill="#f3c849" stroke="#19251f" stroke-width="5">
+              <path d="M80 253 l8 18 19 3 -14 14 4 20 -17 -10 -18 10 4 -20 -14 -14 19 -3 Z"/>
+              <path d="M455 282 l6 13 14 2 -10 10 3 15 -13 -7 -13 7 3 -15 -10 -10 14 -2 Z"/>
+            </g>
+          </svg>
+          <figcaption data-i18n="home.hero.caption">
+            <span class="fig-dot"></span>
+            今日结论：晒到太阳，就算赢。
+          </figcaption>
+        </figure>
+        <div class="sticker sticker-round" aria-hidden="true" data-i18n="home.hero.stickerRound">
+          <span>FREE</span><strong>闲着也是正事</strong><small>NO. 037</small>
+        </div>
+        <div class="sticker sticker-tag" aria-hidden="true" data-i18n="home.hero.stickerTag">100% 不含正经内容</div>
+      </div>
+    </section>
+
+    <section class="daily-strip" aria-label="今日宜忌" data-i18n-aria-label="home.daily.aria">
+      <div class="daily-inner">
+        <div class="daily-label"><span data-i18n="home.daily.today">今日</span><strong data-i18n="home.daily.label">宜 &amp; 忌</strong></div>
+        <div class="daily-items">
+          <p data-i18n="home.daily.item1"><span class="yi">宜</span> 把待办清单折成纸飞机</p>
+          <p data-i18n="home.daily.item2"><span class="yi">宜</span> 对桌上的盆栽说辛苦了</p>
+          <p data-i18n="home.daily.item3"><span class="yi">宜</span> 认真发呆三分钟</p>
+          <p data-i18n="home.daily.item4"><span class="ji">忌</span> 假装很忙</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section issue" id="issue" aria-labelledby="issueTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker" data-i18n="home.issue.kicker"><span>01</span> 本期目录 / ISSUE 04</p>
+          <h2 id="issueTitle" data-i18n="home.issue.title">第 04 期：<em>浪费时间</em> 特辑</h2>
+        </div>
+        <p class="section-aside" data-i18n="home.issue.aside">本期共 3 篇文章，全部读完约需 1 分钟。<br>但我们建议你花 10 分钟，剩下 9 分钟用来发呆。</p>
+      </div>
+
+      <div class="issue-grid">
+        <article class="story story-lead reveal">
+          <button class="story-button" type="button" data-article="waste-time" aria-label="阅读封面故事：论如何优雅地浪费三分钟" data-i18n-aria-label="home.story.waste.aria">
+            <div class="story-art story-art-clock" aria-hidden="true">
+              <div class="art-sun"></div>
+              <div class="clock">
+                <span class="clock-hand clock-hand-hour"></span>
+                <span class="clock-hand clock-hand-minute"></span>
+                <span class="clock-dot"></span>
+              </div>
+              <div class="art-cloud art-cloud-a"></div>
+              <div class="art-cloud art-cloud-b"></div>
+              <span class="art-note" data-i18n="home.story.waste.artNote">其实，它没有指针。</span>
+            </div>
+            <div class="story-body">
+              <div class="story-meta"><span class="tag tag-red" data-i18n="home.story.waste.tag">封面故事</span><span data-i18n="home.story.waste.meta">时间管理 · 反面教材</span></div>
+              <h3 data-i18n="home.story.waste.title">论如何优雅地<br>浪费三分钟</h3>
+              <p data-i18n="home.story.waste.desc">先坐下来。再把手机翻过来。看，三分钟已经过去了。恭喜你，掌握了本期核心技能。</p>
+              <span class="read-more" data-i18n="home.readMore">阅读全文 <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+
+        <article class="story story-small reveal">
+          <button class="story-button" type="button" data-article="daydream-report" aria-label="阅读文章：一份不严谨的走神报告" data-i18n-aria-label="home.story.daydream.aria">
+            <div class="story-art story-art-chart" aria-hidden="true">
+              <div class="chart-head" data-i18n="home.story.daydream.chart">走神指数</div>
+              <div class="chart-bars">
+                <span style="--h: 88%"></span><span style="--h: 64%"></span><span style="--h: 96%"></span><span style="--h: 42%"></span><span style="--h: 75%"></span>
+              </div>
+              <div class="chart-badge">87%</div>
+            </div>
+            <div class="story-body">
+              <div class="story-meta"><span class="tag tag-blue" data-i18n="home.story.daydream.tag">小调查</span><span data-i18n="home.story.daydream.meta">数据来源：我们的想象</span></div>
+              <h3 data-i18n="home.story.daydream.title">一份不严谨的<br>走神报告</h3>
+              <p data-i18n="home.story.daydream.desc">调查显示，87% 的人在读到这句话时已经走神了。</p>
+              <span class="read-more" data-i18n="home.readMore">阅读全文 <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+
+        <article class="story story-small reveal">
+          <button class="story-button" type="button" data-article="tomato" aria-label="阅读文章：番茄的自我修养" data-i18n-aria-label="home.story.tomato.aria">
+            <div class="story-art story-art-tomato" aria-hidden="true">
+              <div class="tomato-leaf"></div>
+              <div class="tomato">
+                <span class="tomato-eye"></span><span class="tomato-eye"></span>
+                <span class="tomato-mouth"></span>
+              </div>
+              <div class="tomato-line"></div>
+              <span class="tomato-caption" data-i18n="home.story.tomato.caption">今天也不想成为炒蛋。</span>
+            </div>
+            <div class="story-body">
+              <div class="story-meta"><span class="tag tag-sage" data-i18n="home.story.tomato.tag">专栏</span><span data-i18n="home.story.tomato.meta">冰箱观察日记</span></div>
+              <h3 data-i18n="home.story.tomato.title">番茄的<br>自我修养</h3>
+              <p data-i18n="home.story.tomato.desc">不是每一颗番茄，都想成为番茄炒蛋。</p>
+              <span class="read-more" data-i18n="home.readMore">阅读全文 <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab" aria-labelledby="labTitle">
+      <div class="lab-inner">
+        <div class="section-head lab-head reveal">
+          <div>
+            <p class="kicker kicker-light" data-i18n="home.lab.kicker"><span>02</span> 互动实验室 / PLAYGROUND</p>
+            <h2 id="labTitle" data-i18n="home.lab.title">请勿<span class="lab-underline">认真</span>。</h2>
+          </div>
+          <p class="section-aside" data-i18n="home.lab.aside">六个无伤大雅的小实验，全部在页面内完成。<br>不下载、不登录、不收集数据。最多浪费你三分钟。</p>
+        </div>
+
+        <div class="lab-grid">
+          <button class="lab-card lab-card-red reveal" type="button" data-experiment="button">
+            <span class="lab-no" data-i18n="home.lab.no1">01 / 手欠测试</span>
+            <span class="lab-icon lab-icon-button" aria-hidden="true"><span data-i18n="home.lab.button.icon">别按</span></span>
+            <span class="lab-title" data-i18n="exp.button.title">红色按钮</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.button">上面写着“请勿按下”。你猜，你会不会按？</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="lab-card lab-card-butter reveal" type="button" data-experiment="breath">
+            <span class="lab-no" data-i18n="home.lab.no2">02 / 伪养生</span>
+            <span class="lab-icon lab-icon-breath" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="lab-title" data-i18n="exp.breath.title">三分钟呼吸练习</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.breath">跟着光点吸气、呼气。据说能延年益寿（并没有）。</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="lab-card lab-card-cream reveal" type="button" data-experiment="busy">
+            <span class="lab-no" data-i18n="home.lab.no3">03 / 职场生存</span>
+            <span class="lab-icon lab-icon-busy" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </span>
+            <span class="lab-title" data-i18n="exp.busy.title">紧急装忙模式</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.busy">一键打开看起来很厉害的文档。有人来了怎么办？按 Esc。</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="lab-card lab-card-blue reveal" type="button" data-experiment="reply">
+            <span class="lab-no" data-i18n="home.lab.no4">04 / 社交急救</span>
+            <span class="lab-icon lab-icon-reply" aria-hidden="true"><i>“</i><i>”</i></span>
+            <span class="lab-title" data-i18n="exp.reply.title">高情商嘴替</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.reply">不知道回什么？让我们替你体面地胡说八道。</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="lab-card lab-card-sage reveal" type="button" data-experiment="luck">
+            <span class="lab-no" data-i18n="home.lab.no5">05 / 玄学检测</span>
+            <span class="lab-icon lab-icon-luck" aria-hidden="true"><i>✦</i></span>
+            <span class="lab-title" data-i18n="exp.luck.title">今日人品检测</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.luck">连接宇宙 Wi-Fi，测一测你今天的隐藏人品值。</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="lab-card lab-card-ink reveal" type="button" data-experiment="wheel">
+            <span class="lab-no" data-i18n="home.lab.no6">06 / 选择困难</span>
+            <span class="lab-icon lab-icon-wheel" aria-hidden="true"><i></i></span>
+            <span class="lab-title" data-i18n="exp.wheel.title">小事轮盘</span>
+            <span class="lab-desc" data-i18n="home.lab.desc.wheel">不知道现在该干嘛？转一下，把命运甩锅给我们。</span>
+            <span class="lab-go" data-i18n="home.lab.go">打开实验 <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+
+        <p class="lab-footnote reveal" data-i18n="home.lab.footnote">温馨提示：所有结果仅供娱乐。如果感到被冒犯，请默念三遍“他们只是太闲了”。</p>
+      </div>
+    </section>
+
+    <section class="section manifesto" id="manifesto" aria-labelledby="manifestoTitle">
+      <div class="manifesto-grid">
+        <div class="manifesto-copy reveal">
+          <p class="kicker" data-i18n="home.manifesto.kicker"><span>03</span> 俱乐部宣言 / MANIFESTO</p>
+          <h2 id="manifestoTitle" data-i18n="home.manifesto.title">我们相信，人生中至少有三分钟，是可以<span class="mark-yellow">不干正事</span>的。</h2>
+          <p class="manifesto-lead" data-i18n="home.manifesto.lead">在这个连发呆都要被问“你在想什么”的时代，calmlemon 想替那些没什么用、但让人偷偷笑了一下的小事，留一小块地方。</p>
+          <p data-i18n="home.manifesto.p2">我们不教你成功，不帮你自律，也不打算优化你的早晨。我们只是觉得：偶尔走个神，日子会好过一点。</p>
+        </div>
+        <div class="manifesto-stats reveal">
+          <div class="stat-card stat-card-red">
+            <strong>00</strong>
+            <span data-i18n="home.manifesto.stat1">台服务器用来保存你的隐私</span>
+          </div>
+          <div class="stat-card stat-card-cream">
+            <strong>00</strong>
+            <span data-i18n="home.manifesto.stat2">个账号需要你注册登录</span>
+          </div>
+          <div class="stat-card stat-card-butter">
+            <strong>100%</strong>
+            <span data-i18n="home.manifesto.stat3">认真的胡说八道</span>
+          </div>
+          <div class="manifesto-stamp" aria-hidden="true" data-i18n="home.manifesto.stamp">
+            <span>calmlemon 认证</span>
+            <strong>纯属娱乐</strong>
+            <small>JUST FOR FUN</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter" id="newsletter" aria-labelledby="newsletterTitle">
+      <div class="newsletter-card reveal">
+        <div class="newsletter-deco newsletter-deco-a" aria-hidden="true">✳</div>
+        <div class="newsletter-deco newsletter-deco-b" aria-hidden="true"></div>
+        <div class="newsletter-copy">
+          <p class="kicker kicker-light" data-i18n="home.news.kicker"><span>04</span> calmlemon 通讯 / THE IDLE LETTER</p>
+          <h2 id="newsletterTitle" data-i18n="home.news.title">订阅《calmlemon 通讯》，<br>把废话直接送进收件箱。</h2>
+          <p data-i18n="home.news.text">每周一封，内容包括：本周宜忌、一篇没什么用的短文，以及我们编辑最近又在工位上发现了什么。</p>
+        </div>
+        <form class="signup-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" data-i18n="home.news.label">你的邮箱</label>
+          <div class="signup-row">
+            <input id="newsletterEmail" type="email" inputmode="email" autocomplete="off" placeholder="you@example.com">
+            <button class="btn btn-butter" type="submit" id="newsletterSubmit" data-i18n="home.news.button">订阅 calmlemon 通讯 <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-note" id="newsletterNote" aria-live="polite" data-i18n="home.news.note">放心，我们连你的邮箱都不打算存。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html" aria-label="回到顶部" data-i18n-aria-label="home.footer.topAria">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span class="brand-name">calmlemon</span>
+        </a>
+        <p data-i18n="home.footer.tagline">正经地，做一些不正经的小事。</p>
+      </div>
+      <div class="footer-links" aria-label="页脚导航" data-i18n-aria-label="home.footer.navLabel">
+        <div>
+          <span class="footer-label" data-i18n="home.footer.col1">逛一逛</span>
+          <a href="#issue" data-i18n="home.nav.issue">本期目录</a>
+          <a href="#lab" data-i18n="home.nav.lab">互动实验室</a>
+          <a href="#manifesto" data-i18n="home.nav.manifesto">俱乐部宣言</a>
+        </div>
+        <div>
+          <span class="footer-label" data-i18n="home.footer.col2">说清楚</span>
+          <button type="button" data-info="rules" data-i18n="home.footer.rules">俱乐部须知</button>
+          <button type="button" data-info="privacy" data-i18n="home.footer.privacy">隐私说明</button>
+          <button type="button" data-info="contact" data-i18n="home.footer.contact">联系我们</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="home.footer.copyright">© 2026 calmlemon · 一本没什么用的电子杂志</span>
+      <span data-i18n="home.footer.made">Made with sunshine, not with your data.</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-shell" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <div class="modal-bar">
+        <span class="modal-kicker" id="modalKicker">calmlemon</span>
+        <button class="modal-close" type="button" data-close-modal aria-label="关闭弹窗" data-i18n-aria-label="modal.close">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal-scroll">
+        <div class="modal-heading">
+          <h2 id="modalTitle">标题</h2>
+          <p id="modalDesc" hidden></p>
+        </div>
+        <div class="modal-content" id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
