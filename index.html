@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calmlemon — A small club of unnecessary things</title>
+  <meta name="description" content="calmlemon is a small club with three doors: a magazine, a playground, and a lost-and-found desk for your attention. Pick one. None of them are useful.">
+  <meta name="theme-color" content="#f4ead8">
+  <meta property="og:title" content="calmlemon — Pick a door. None of them are useful.">
+  <meta property="og:description" content="A magazine, a playground, and a slightly suspicious lost-and-found desk. All in one small club.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calmlemon787.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <script>(function(){try{var p=new URLSearchParams(location.search).get('lang');var v=(p||localStorage.getItem('calmlemon_lang')||'en').toLowerCase();var l=v.indexOf('zh')===0?'zh-CN':v.indexOf('ja')===0?'ja':v.indexOf('es')===0?'es':'en';document.documentElement.lang=l;document.documentElement.dataset.lang=l==='zh-CN'?'zh':l;}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="locales.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="hub.js" defer></script>
+</head>
+<body class="hub-page" data-page="hub">
+  <a class="skip-link" href="#hubMain" data-i18n="hub.skip">Skip to content</a>
+
+  <div class="top-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span data-i18n="hub.ticker.issue">calmlemon · Issue 04 · Winter</span><i>✳</i>
+      <span data-i18n="hub.ticker.open">Three doors · All open · No wrong answer</span><i>✳</i>
+      <span data-i18n="hub.ticker.branches">One small club · Three branches</span><i>✳</i>
+      <span data-i18n="hub.ticker.noPoint">No accounts · No cookies · No point</span><i>✳</i>
+      <span data-i18n="hub.ticker.issue">calmlemon · Issue 04 · Winter</span><i>✳</i>
+      <span data-i18n="hub.ticker.open">Three doors · All open · No wrong answer</span><i>✳</i>
+      <span data-i18n="hub.ticker.branches">One small club · Three branches</span><i>✳</i>
+      <span data-i18n="hub.ticker.noPoint">No accounts · No cookies · No point</span><i>✳</i>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-wrap" aria-label="主导航" data-i18n-aria-label="hub.nav.label">
+      <a class="brand" href="#hubMain" aria-label="calmlemon 首页" data-i18n-aria-label="home.brandAria">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-name">calmlemon</span>
+        <span class="brand-en" data-i18n="hub.brand.en">A SMALL CLUB</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#doors" data-i18n="hub.nav.doors">Today's doors</a>
+        <a href="lost-attention.html" data-i18n="hub.nav.found">Lost &amp; Found</a>
+        <a href="issue-04.html" data-i18n="hub.nav.magazine">The Magazine</a>
+        <a href="#how" data-i18n="hub.nav.how">How it works</a>
+      </div>
+      <div class="nav-actions">
+        <label class="lang-switch">
+          <span class="lang-glyph" aria-hidden="true">◎</span>
+          <select data-lang-switcher data-i18n-aria-label="lang.label" aria-label="Language">
+            <option value="zh">中文</option>
+            <option value="en">EN</option>
+            <option value="ja">日本語</option>
+            <option value="es">ES</option>
+          </select>
+        </label>
+        <button class="btn btn-small btn-ink" type="button" data-random-door data-i18n="hub.nav.random">Surprise me <span aria-hidden="true">↗</span></button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" data-i18n-aria-label="home.menu.open" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="hubMain">
+    <section class="hub-hero" aria-labelledby="hubTitle">
+      <div class="hub-hero-copy">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span> <span data-i18n="hub.hero.eyebrow">A small club of unnecessary things · EST. WHENEVER</span></p>
+        <h1 class="hub-title reveal" id="hubTitle" data-i18n="hub.hero.title">Pick a door.<br><span class="mark-red">None</span> of them<br>are useful.</h1>
+        <p class="hub-lead reveal" data-i18n="hub.hero.lead">calmlemon is three small places pretending to be one: a magazine about wasting time, a playground of harmless experiments, and a lost-and-found desk for stray attention. You are cordially invited to choose badly.</p>
+        <div class="hub-actions reveal">
+          <button class="btn btn-primary btn-large" type="button" data-random-door data-i18n="hub.hero.primary">Open a random door <span aria-hidden="true">↗</span></button>
+          <a class="btn btn-ghost btn-large" href="#doors" data-i18n="hub.hero.secondary">See all three doors <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hub-proof reveal">
+          <div class="avatar-stack" aria-hidden="true" data-i18n="hub.hero.avatars"><span>3</span><span>0</span><span>✳</span></div>
+          <p data-i18n="hub.hero.proof"><strong>3</strong> branches, <strong>0</strong> accounts, <strong>1</strong> slightly suspicious club.<br>No useful advice guaranteed.</p>
+        </div>
+      </div>
+
+      <div class="hub-art reveal" aria-label="The calmlemon directory of three doors" data-i18n-aria-label="hub.hero.artAria">
+        <div class="hub-sun" aria-hidden="true"></div>
+        <div class="hub-board">
+          <div class="hub-board-head">
+            <span data-i18n="hub.board.head">THE CALMLEMON DIRECTORY</span>
+            <span data-i18n="hub.board.issue">NO. 04</span>
+          </div>
+          <div class="hub-board-doors">
+            <a class="hub-mini-door hub-mini-magazine" href="issue-04.html">
+              <span class="hub-mini-no">01</span>
+              <strong data-i18n="hub.mini.magazine.title">The Magazine</strong>
+              <em data-i18n="hub.mini.magazine.cta">Read / Play ↗</em>
+            </a>
+            <a class="hub-mini-door hub-mini-found" href="lost-attention.html">
+              <span class="hub-mini-no">02</span>
+              <strong data-i18n="hub.mini.found.title">Lost &amp; Found</strong>
+              <em data-i18n="hub.mini.found.cta">Claim it ↗</em>
+            </a>
+            <a class="hub-mini-door hub-mini-ticket" href="invite.html">
+              <span class="hub-mini-no">03</span>
+              <strong data-i18n="hub.mini.ticket.title">The Ticket</strong>
+              <em data-i18n="hub.mini.ticket.cta">Tear it ↗</em>
+            </a>
+          </div>
+          <p class="hub-board-foot" data-i18n="hub.board.foot">All doors open. None lead to productivity.</p>
+        </div>
+        <div class="hub-stamp" aria-hidden="true" data-i18n="hub.stamp">OPEN<br>24 / 7<br>✳</div>
+      </div>
+    </section>
+
+    <section class="daily-strip hub-strip" aria-label="A note from the club" data-i18n-aria-label="hub.strip.aria">
+      <div class="daily-inner">
+        <div class="daily-label"><span data-i18n="hub.strip.small">NOTE</span><strong data-i18n="hub.strip.label">FROM THE CLUB</strong></div>
+        <div class="daily-items hub-strip-items">
+          <p data-i18n="hub.strip.item1">No sign-up. No password. No useful advice.</p>
+          <p data-i18n="hub.strip.item2">Three branches. Pick the one that wastes your time best.</p>
+          <p data-i18n="hub.strip.item3">Every door leads somewhere slightly unnecessary.</p>
+          <p data-i18n="hub.strip.item4">If lost, return to this page. We are not surprised.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hub-doors" id="doors" aria-labelledby="doorsTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker" data-i18n="hub.doors.kicker"><span>01</span> TODAY'S OPEN DOORS / PICK ONE</p>
+          <h2 id="doorsTitle" data-i18n="hub.doors.title">Three doors. <em>No wrong answer.</em></h2>
+        </div>
+        <p class="section-aside" data-i18n="hub.doors.aside">Each one is a different kind of useless.<br>You can visit all three. We won't tell anyone.</p>
+      </div>
+
+      <div class="hub-door-grid">
+        <a class="door-card door-magazine reveal" href="issue-04.html">
+          <div class="door-top"><span class="door-no">01</span><span class="door-tag" data-i18n="hub.door1.tag">READ + PLAY</span></div>
+          <div class="door-art door-art-magazine" aria-hidden="true">04</div>
+          <h3 data-i18n="hub.door1.title">The Magazine</h3>
+          <p data-i18n="hub.door1.desc">Issue 04: The Art of Wasting Time. Three unserious essays, six harmless experiments, and one very suspicious newsletter form.</p>
+          <span class="door-cta" data-i18n="hub.door1.cta">Open the issue <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="door-card door-found reveal" href="lost-attention.html">
+          <div class="door-top"><span class="door-no">02</span><span class="door-tag" data-i18n="hub.door2.tag">NEW / LOST PROPERTY</span></div>
+          <div class="door-art door-art-found" aria-hidden="true">?</div>
+          <h3 data-i18n="hub.door2.title">Lost &amp; Found</h3>
+          <p data-i18n="hub.door2.desc">A piece of your attention was found wandering near the internet, completely unattended. It is waiting at the desk to be claimed.</p>
+          <span class="door-cta" data-i18n="hub.door2.cta">Claim your attention <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="door-card door-ticket reveal" href="invite.html">
+          <div class="door-top"><span class="door-no">03</span><span class="door-tag" data-i18n="hub.door3.tag">TEAR TO OPEN</span></div>
+          <div class="door-art door-art-ticket" aria-hidden="true"><span>ADMIT ONE</span><strong>✳</strong></div>
+          <h3 data-i18n="hub.door3.title">The Experience Ticket</h3>
+          <p data-i18n="hub.door3.desc">A small invitation, a ticket that never needed tearing, and three minutes of completely unnecessary joy.</p>
+          <span class="door-cta" data-i18n="hub.door3.cta">Tear it open <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="hub-how" id="how" aria-labelledby="howTitle">
+      <div class="hub-how-inner">
+        <div class="section-head hub-how-head reveal">
+          <div>
+            <p class="kicker kicker-light" data-i18n="hub.how.kicker"><span>02</span> HOW THIS PLACE WORKS / IT MOSTLY DOESN'T</p>
+            <h2 id="howTitle" data-i18n="hub.how.title">One small club.<br>Three rooms.<br><span class="lab-underline">No point.</span></h2>
+          </div>
+          <p class="section-aside" data-i18n="hub.how.aside">No login. No app. No grand philosophy.<br>Just a few doors, slightly open, waiting for someone with three spare minutes.</p>
+        </div>
+        <div class="hub-how-grid">
+          <article class="hub-how-card reveal">
+            <span class="hub-how-no">01</span>
+            <h3 data-i18n="hub.how.noAccounts.title">No accounts</h3>
+            <p data-i18n="hub.how.noAccounts.text">Nothing to sign up for, nothing to log in to. The doors are just doors. If you forget where you were going, you are already doing it right.</p>
+          </article>
+          <article class="hub-how-card reveal">
+            <span class="hub-how-no">02</span>
+            <h3 data-i18n="hub.how.noAdvice.title">No useful advice</h3>
+            <p data-i18n="hub.how.noAdvice.text">We won't teach you success, productivity, or how to optimize your morning. We are much more interested in what you do when nobody is asking you to be useful.</p>
+          </article>
+          <article class="hub-how-card reveal">
+            <span class="hub-how-no">03</span>
+            <h3 data-i18n="hub.how.noData.title">No data collection</h3>
+            <p data-i18n="hub.how.noData.text">Everything stays in your browser. The only thing this site remembers is your language choice. No trackers, no emails, no cookies, no tiny spy in the corner.</p>
+          </article>
+        </div>
+        <div class="hub-closing reveal">
+          <p data-i18n="hub.cta.text">Still not sure which door to pick? That's fine. Indecision is a perfectly valid way to spend a visit.</p>
+          <button class="btn btn-butter btn-large" type="button" data-random-door data-i18n="hub.cta.button">Let fate choose <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#hubMain" aria-label="Back to top" data-i18n-aria-label="home.footer.topAria">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span class="brand-name">calmlemon</span>
+        </a>
+        <p data-i18n="home.footer.tagline">Do something beautifully unnecessary.</p>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation" data-i18n-aria-label="hub.footer.navLabel">
+        <div>
+          <span class="footer-label" data-i18n="hub.footer.col1">Open a door</span>
+          <a href="issue-04.html" data-i18n="hub.footer.magazine">The Magazine</a>
+          <a href="lost-attention.html" data-i18n="hub.footer.found">Lost &amp; Found</a>
+          <a href="invite.html" data-i18n="hub.footer.ticket">The Experience Ticket</a>
+        </div>
+        <div>
+          <span class="footer-label" data-i18n="hub.footer.col2">Slightly useful</span>
+          <a href="issue-04.html#newsletter" data-i18n="hub.footer.newsletter">The Idle Letter</a>
+          <a href="issue-04.html" data-i18n="hub.footer.notes">Club notes &amp; privacy</a>
+          <a href="#hubMain" data-i18n="hub.footer.top">Back to the top</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="hub.footer.copyright">© 2026 calmlemon · A small club of unnecessary things</span>
+      <span data-i18n="home.footer.made">Made with sunshine, not with your data.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
